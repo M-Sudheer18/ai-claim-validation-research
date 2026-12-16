@@ -1,8 +1,25 @@
 # AI Research Validation Framework
 
+<<<<<<< HEAD
 My work in the **Excelerate Prompt Engineering Research and Integration Internship**, completed as part of Team 10.
 
 **Sudheer Muthyala**
+=======
+**Team 10, Excelerate Prompt Engineering Research and Integration Internship**
+
+## Contents
+
+- [Overview](#overview)
+- [Repository structure](#repository-structure)
+- [Week 1: Structured prompting](#week-1-structured-prompting)
+- [Week 2: Experiments and evaluation](#week-2-experiments-and-evaluation)
+- [Week 3: Validation, hallucination and bias](#week-3-validation-hallucination-and-bias)
+- [Week 4: Workflow blueprint](#week-4-workflow-blueprint)
+- [Week 4: Prompt repository](#week-4-prompt-repository)
+- [Best practices](#best-practices)
+- [Limitations](#limitations)
+- [Contributors](#contributors)
+>>>>>>> de7ae75a3dbfc3229349775ae0dc87dd6ace3cf0
 
 ## Overview
 
