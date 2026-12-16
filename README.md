@@ -1,7 +1,5 @@
 # Prompt Engineering Research Portfolio: Advanced Guide
 
-[← Back to the simple README](README.md)
-
 **Team 10, Excelerate Prompt Engineering Research and Integration Internship**
 
 ## Contents
