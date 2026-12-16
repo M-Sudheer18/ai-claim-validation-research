@@ -1,6 +1,5 @@
 # AI Research Validation Framework
 
-<<<<<<< HEAD
 My work in the **Excelerate Prompt Engineering Research and Integration Internship**, completed as part of Team 10.
 
 **Sudheer Muthyala**
