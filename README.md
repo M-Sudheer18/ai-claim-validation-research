@@ -18,7 +18,7 @@ My work in the **Excelerate Prompt Engineering Research and Integration Internsh
 - [Best practices](#best-practices)
 - [Limitations](#limitations)
 - [Contributors](#contributors)
->>>>>>> de7ae75a3dbfc3229349775ae0dc87dd6ace3cf0
+
 
 ## Overview
 
